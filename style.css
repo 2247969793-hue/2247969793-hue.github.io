@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color: #1f2937; background: #f8fafc; line-height: 1.7; }
+header { background: #0f172a; color: #fff; padding: 3rem 1.5rem 2.5rem; text-align: center; }
+header h1 { margin: 0; font-size: 2rem; }
+header h1 span { font-size: 1.1rem; font-weight: 400; color: #94a3b8; }
+.tagline { color: #cbd5e1; margin: 0.5rem 0 0; }
+main { max-width: 720px; margin: 0 auto; padding: 2rem 1.5rem; }
+section { margin-bottom: 2rem; }
+h2 { font-size: 1.25rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.4rem; }
+a { color: #0369a1; }
+li { margin-bottom: 0.6rem; }
+footer { text-align: center; color: #64748b; font-size: 0.9rem; padding: 1.5rem; border-top: 1px solid #e2e8f0; }
